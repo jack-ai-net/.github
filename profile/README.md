@@ -38,20 +38,3 @@ generic solutions quietly underperform. What we release here is the part that
 stands on its own — usable without any account of ours, and without our servers
 in the path.
 
----
-
-<div dir="rtl">
-
-## جاك-إيه آي
-
-بنبني الأنظمة اللي بتشغّل مؤسستك — إدارة العمليات والمالية والمنصات ولوحات
-التحكم — وبندمج فيها ذكاء اصطناعي بيشتغل مع عملائك فعلياً.
-
-تأسست عام 2023.
-
-### مفتوح المصدر
-
-بننشر الأدوات اللي بتنفع لحالها — بتشتغل بلا أي حساب عنا وبلا ما تمر بسيرفراتنا.
-شغلنا كتير منه بالعربي، وهي اللغة اللي أدواتها أقل وأضعف عادة.
-
-</div>
