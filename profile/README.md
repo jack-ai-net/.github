@@ -33,6 +33,5 @@ industries.
 |---|---|
 | [stt-mcp](https://github.com/jack-ai-net/stt-mcp) | Local MCP server that transcribes audio with OpenAI — name a file path in chat, get the text back. Handles Arabic, including dialect, and WhatsApp `.opus` voice notes. |
 | [studio-hub-mcp](https://github.com/jack-ai-net/studio-hub-mcp) | Self-hosted MCP server that gives ChatGPT, Claude, and other AI apps a shared workspace for handing work from one to another. |
-| [jack-ai-nexus-skills](https://github.com/jack-ai-net/jack-ai-nexus-skills) | Claude Code skill that helps JackAI Nexus customers with setup, channel integrations, AI assistant configuration, and lead management. |
 
-Much of our work is in Arabic, where tooling tends to be thinnest and where generic solutions quietly underperform. Our standalone tools run without an account of ours or our servers; Nexus Skills is a resource for JackAI Nexus customers.
+Much of our work is in Arabic, where tooling tends to be thinnest and where generic solutions quietly underperform. What we release here is the part that stands on its own — usable without any account of ours, and without our servers in the path.
