@@ -33,5 +33,6 @@ industries.
 |---|---|
 | [stt-mcp](https://github.com/jack-ai-net/stt-mcp) | Local MCP server that transcribes audio with OpenAI — name a file path in chat, get the text back. Handles Arabic, including dialect, and WhatsApp `.opus` voice notes. |
 | [shared-workspace-mcp](https://github.com/jack-ai-net/shared-workspace-mcp) | Self-hosted MCP server that gives ChatGPT, Claude, and other AI apps a shared workspace for handing work from one to another. |
+| [kids-typing-tv](https://github.com/jack-ai-net/kids-typing-tv) | Android TV app that teaches children to type and spell in Arabic and English, with spoken Arabic dictation. Works offline with any keyboard. |
 
 Much of our work is in Arabic, where tooling tends to be thinnest and where generic solutions quietly underperform. What we release here is the part that stands on its own — usable without any account of ours, and without our servers in the path.
